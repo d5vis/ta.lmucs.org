@@ -21,7 +21,7 @@ const NAV_LIST_BUTTONS = [
   { label: 'Teaching', href: 'https://schedule.lmucs.org/', target: '_blank' },
   {
     label: 'Real-time Display',
-    href: 'https://tutor.lmucs.org/list',
+    href: 'https://display.lmucs.org/list',
     target: '_blank',
   },
   { label: 'Lab Rules', href: '/lab-rules' },
@@ -59,7 +59,7 @@ const NAV_MENU_BUTTONS = [
       {
         icon: <CalendarIcon />,
         label: 'TA Real-time',
-        href: 'https://tutor.lmucs.org/list',
+        href: 'https://display.lmucs.org/list',
       },
     ],
   },
