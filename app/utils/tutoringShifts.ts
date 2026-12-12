@@ -1,7 +1,7 @@
 import { DateTime } from 'luxon'
 
 /**
- * The in-lab tutoring schedule from TA Draft (draft.lmucs.org), turned into
+ * The in-lab tutoring schedule from TA Draft (team.lmucs.org), turned into
  * FullCalendar events. Each shift there repeats weekly between its own first
  * and last date, so it becomes a weekly recurring event bounded by those; a
  * shift changed for one week, or from some week on, arrives as several shifts
