@@ -17,7 +17,7 @@ import type { TutoringShiftsResponse } from './tutoringShifts'
  * recruit-next itself, over its own signed connection, so this site talks to
  * one app only.
  */
-const DRAFT_BASE_URL_PROD = 'https://draft.lmucs.org'
+const DRAFT_BASE_URL_PROD = 'https://team.lmucs.org'
 /**
  * `next dev` takes the first free port from 3000 up, so where TA Draft lands
  * depends on what else is running. Each is tried in turn, and the app header
