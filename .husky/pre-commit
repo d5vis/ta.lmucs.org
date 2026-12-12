@@ -1,0 +1,2 @@
+# The full checks run on every commit.
+pnpm run ci

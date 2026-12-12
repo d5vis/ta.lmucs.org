@@ -1,2 +1,2 @@
-pnpm run ci
+# The production build runs before every push; the checks ran on commit.
 pnpm run build
