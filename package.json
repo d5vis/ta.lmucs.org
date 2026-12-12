@@ -6,12 +6,12 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "test": "jest",
     "clean": "rm -rf .next node_modules pnpm-lock.yaml",
     "tsc": "tsc --noEmit",
-    "ci": "pnpm run tsc && pnpm run lint:fix && pnpm run test",
+    "ci": "pnpm run tsc && pnpm run lint && pnpm run test",
     "prepare": "husky"
   },
   "dependencies": {
